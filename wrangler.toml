@@ -1,0 +1,12 @@
+name = "bspot-backend"
+main = "src/index.ts"
+compatibility_date = "2025-09-23"
+
+# 本番環境 (デフォルト)
+[[d1_databases]]
+binding = "POSTS_DB"
+database_name = "posts-prod"
+
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "images-prod"
